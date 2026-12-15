@@ -1,0 +1,111 @@
+
+[
+    {
+        "id": 1,
+        "title": "Le Petit Prince",
+        "author": "Antoine de Saint-Exupéry",
+        "description": "Un petit prince voyage de planète en planète et découvre la vie des adultes.",
+        "image": "images/petit-prince.jpg",
+        "category": "Conte",
+        "status": "Très bon état"
+    },
+    {
+        "id": 2,
+        "title": "L'Alchimiste",
+        "author": "Paulo Coelho",
+        "description": "Un jeune berger part à la recherche de son trésor et de sa légende personnelle.",
+        "image": "images/alchimiste.jpg",
+        "category": "Roman",
+        "status": "Bon état"
+    },
+    {
+        "id": 3,
+        "title": "1984",
+        "author": "George Orwell",
+        "description": "Dans un monde surveillé par Big Brother, un homme essaie de rester libre.",
+        "image": "images/1984.jpg",
+        "category": "Science-fiction",
+        "status": "Bon état"
+    },
+    {
+        "id": 4,
+        "title": "L'Étranger",
+        "author": "Albert Camus",
+        "description": "L'histoire de Meursault, un homme indifférent au monde qui l'entoure.",
+        "image": "images/etranger.jpg",
+        "category": "Philosophie",
+        "status": "État correct"
+    },
+    {
+        "id": 5,
+        "title": "Harry Potter à l'école des sorciers",
+        "author": "J.K. Rowling",
+        "description": "Un orphelin découvre qu'il est un sorcier et entre à l'école de Poudlard.",
+        "image": "images/harry-potter.jpg",
+        "category": "Fantasy",
+        "status": "Très bon état"
+    },
+    {
+        "id": 6,
+        "title": "Les Misérables",
+        "author": "Victor Hugo",
+        "description": "Le destin de Jean Valjean, un ancien forçat qui cherche à se racheter.",
+        "image": "images/miserables.jpg",
+        "category": "Classique",
+        "status": "État correct"
+    },
+    {
+        "id": 7,
+        "title": "Le Seigneur des anneaux",
+        "author": "J.R.R. Tolkien",
+        "description": "Une troupe de héros doit détruire un anneau maléfique pour sauver le monde.",
+        "image": "images/seigneur-des-anneaux.jpg",
+        "category": "Fantasy",
+        "status": "Bon état"
+    },
+    {
+        "id": 8,
+        "title": "Sapiens",
+        "author": "Yuval Noah Harari",
+        "description": "Une histoire de l'humanité, des premiers hommes jusqu'à aujourd'hui.",
+        "image": "images/sapiens.jpg",
+        "category": "Essai",
+        "status": "Très bon état"
+    },
+    {
+        "id": 9,
+        "title": "Le Comte de Monte-Cristo",
+        "author": "Alexandre Dumas",
+        "description": "Un homme injustement emprisonné prépare sa vengeance après son évasion.",
+        "image": "images/monte-cristo.jpg",
+        "category": "Classique",
+        "status": "Bon état"
+    },
+    {
+        "id": 10,
+        "title": "Les Hauts de Hurlevent",
+        "author": "Emily Brontë",
+        "description": "Une histoire d'amour passionnée et tragique entre Heathcliff et Catherine.",
+        "image": "images/hauts-de-hurlevent.jpg",
+        "category": "Roman",
+        "status": "État correct"
+    },
+    {
+        "id": 11,
+        "title": "Da Vinci Code",
+        "author": "Dan Brown",
+        "description": "Un professeur enquête sur un meurtre au Louvre et sur un secret ancien.",
+        "image": "images/da-vinci-code.jpg",
+        "category": "Thriller",
+        "status": "Bon état"
+    },
+    {
+        "id": 12,
+        "title": "Le Prophète",
+        "author": "Khalil Gibran",
+        "description": "Un sage parle de l'amour, du travail et de la vie avant de quitter la ville.",
+        "image": "images/le-prophete.jpg",
+        "category": "Philosophie",
+        "status": "Très bon état"
+    }
+]
